@@ -271,6 +271,7 @@ header.scrolled{background:rgba(0,0,0,.8);backdrop-filter:blur(14px);-webkit-bac
 .form-success strong,.form-error-box strong{display:block;font-size:14.5px}
 .form-success span,.form-error-box span{font-size:13px;color:var(--muted)}
 .form-error-box a{text-decoration:underline}
+.form-error-box a.btn{text-decoration:none;margin-top:16px;padding:12px 22px;font-size:13px;color:#000}
 #submitBtn[disabled]{opacity:.7;cursor:not-allowed}
 
 footer{padding:56px 0 30px;border-top:1px solid var(--line)}
@@ -355,6 +356,7 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line)}
   .rv,.reveal,.stagger>*,.giant .ch,.cut,.sk,.spot{opacity:1!important;transform:none!important}
 }
 </style>
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
 </head>
 <body class="locked">
 <div class="progress" id="progress"></div>
@@ -556,28 +558,27 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line)}
           <a href="https://www.linkedin.com/in/maryam-aslam-119b18410" target="_blank" rel="noopener noreferrer" class="social-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>LinkedIn</a>
           <a href="https://www.instagram.com/maryam.webdev?stkn=cDA3YzB1YzB4MWp3" target="_blank" rel="noopener noreferrer" class="social-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c2.7 0 3 .01 4.1.06 1.1.05 1.85.23 2.5.48.68.27 1.25.62 1.82 1.19.57.57.92 1.14 1.19 1.82.25.65.43 1.4.48 2.5.05 1.1.06 1.4.06 4.1s-.01 3-.06 4.1c-.05 1.1-.23 1.85-.48 2.5a4.9 4.9 0 01-1.19 1.82c-.57.57-1.14.92-1.82 1.19-.65.25-1.4.43-2.5.48-1.1.05-1.4.06-4.1.06s-3-.01-4.1-.06c-1.1-.05-1.85-.23-2.5-.48a4.9 4.9 0 01-1.82-1.19 4.9 4.9 0 01-1.19-1.82c-.25-.65-.43-1.4-.48-2.5C2.01 15 2 14.7 2 12s.01-3 .06-4.1c.05-1.1.23-1.85.48-2.5.27-.68.62-1.25 1.19-1.82A4.9 4.9 0 015.55 2.4c.65-.25 1.4-.43 2.5-.48C9.15 1.87 9.45 1.86 12 1.86V2z"/></svg>Instagram</a>
           <a href="https://www.facebook.com/profile.php?id=61593939843812&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" class="social-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.13h-3.1V7.87c0-.9.25-1.52 1.55-1.52h1.65V3.53C15.9 3.38 15.03 3.3 14.05 3.3c-2.66 0-4.48 1.62-4.48 4.6v2.97H6.9V14h2.67v7h3.93z"/></svg>Facebook</a>
-          <a href="mailto:hiaslammaryam2@gmail.com" class="social-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5.5A2.5 2.5 0 014.5 3h15A2.5 2.5 0 0122 5.5v13a2.5 2.5 0 01-2.5 2.5h-15A2.5 2.5 0 012 18.5v-13zm2.2.2 7.8 6.1 7.8-6.1H4.2zM20 7.3l-7.4 5.8a1 1 0 01-1.2 0L4 7.3V18.5c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.3z"/></svg>Email</a>
+          <a href="mailto:maryamaslam.dev@gmail.com" class="social-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5.5A2.5 2.5 0 014.5 3h15A2.5 2.5 0 0122 5.5v13a2.5 2.5 0 01-2.5 2.5h-15A2.5 2.5 0 012 18.5v-13zm2.2.2 7.8 6.1 7.8-6.1H4.2zM20 7.3l-7.4 5.8a1 1 0 01-1.2 0L4 7.3V18.5c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V7.3z"/></svg>Email</a>
         </div>
       </div>
-      <form class="contact-form reveal" id="contactForm" novalidate action="https://formsubmit.co/hiaslammaryam2@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="New inquiry from your portfolio site">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <form class="contact-form reveal" id="contactForm" novalidate action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="3e9cd964-74f7-494b-906b-df2c6c110117">
+        <input type="hidden" name="subject" value="New inquiry from your portfolio site">
         <div class="form-row">
           <div class="field"><label for="fname">Full Name</label><input type="text" id="fname" name="name" placeholder="Your full name"><span class="err">Please enter your name.</span></div>
           <div class="field"><label for="femail">Email Address</label><input type="email" id="femail" name="email" placeholder="you@email.com"><span class="err">Please enter a valid email.</span></div>
         </div>
         <div class="form-row">
-          <div class="field"><label for="fcompany">Business / Company</label><input type="text" id="fcompany" name="company" placeholder="Optional"></div>
+          <div class="field"><label for="fcompany">Business / Company</label><input type="text" id="fcompany" name="business" placeholder="Optional"></div>
           <div class="field"><label for="ftype">Project Type</label>
-            <select id="ftype" name="type"><option value="">Select a type</option><option>Business Website</option><option>Landing Page</option><option>Restaurant Website</option><option>Gym Website</option><option>Hospital Website</option><option>Travel Website</option><option>Real Estate Website</option><option>Website Redesign</option><option>Other</option></select>
+            <select id="ftype" name="projectType"><option value="">Select a type</option><option>Business Website</option><option>Landing Page</option><option>Restaurant Website</option><option>Gym Website</option><option>Hospital Website</option><option>Travel Website</option><option>Real Estate Website</option><option>Website Redesign</option><option>Other</option></select>
             <span class="err">Please select a project type.</span></div>
         </div>
-        <div class="field"><label for="fdetails">Project Details</label><textarea id="fdetails" name="details" placeholder="Tell me a bit about what you're looking to build..."></textarea><span class="err">Please share a few details about your project.</span></div>
+        <div class="field"><label for="fdetails">Project Details</label><textarea id="fdetails" name="message" placeholder="Tell me a bit about what you're looking to build..."></textarea><span class="err">Please share a few details about your project.</span></div>
         <button type="submit" class="btn btn-primary" style="width:100%" id="submitBtn"><span id="submitBtnText">Send Project Inquiry</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
         <div class="form-success" id="formSuccess"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg><div><strong>Message sent successfully!</strong><span>Thanks for reaching out — I'll get back to you within 24–48 hours.</span></div></div>
-        <div class="form-error-box" id="formErrorBox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg><div><strong>Something went wrong.</strong><span>Your message couldn't be sent — please try again, or email me directly at <a href="mailto:hiaslammaryam2@gmail.com">hiaslammaryam2@gmail.com</a>.</span></div></div>
+        <div class="form-error-box" id="formErrorBox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg><div><strong>Couldn't send from the website right now.</strong><span>No problem — your message is saved in the form. Send it straight to my inbox with the button below, or email me at <a href="mailto:maryamaslam.dev@gmail.com">maryamaslam.dev@gmail.com</a>.</span><a class="btn btn-primary mail-fb" id="mailFallback" href="mailto:maryamaslam.dev@gmail.com">Send via email app</a></div></div>
       </form>
     </div>
   </div>
@@ -589,7 +590,7 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line)}
     <div class="footer-grid">
       <div class="footer-brand"><a href="#home" class="brand"><span class="brand-mark">MA</span><span>Maryam Aslam</span></a><p>Front-End Developer from Khanewal. Building modern, responsive websites for businesses and brands.</p></div>
       <div class="footer-col"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-      <div class="footer-col"><h4>Social</h4><a href="https://github.com/maryam-deve" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/maryam-aslam-119b18410" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/maryam.webdev?stkn=cDA3YzB1YzB4MWp3" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/profile.php?id=61593939843812&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Facebook</a><a href="mailto:hiaslammaryam2@gmail.com">hiaslammaryam2@gmail.com</a></div>
+      <div class="footer-col"><h4>Social</h4><a href="https://github.com/maryam-deve" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/maryam-aslam-119b18410" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.instagram.com/maryam.webdev?stkn=cDA3YzB1YzB4MWp3" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/profile.php?id=61593939843812&mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Facebook</a><a href="mailto:maryamaslam.dev@gmail.com">maryamaslam.dev@gmail.com</a></div>
     </div>
     <div class="footer-bottom"><span>© 2026 Maryam Aslam. All rights reserved.</span><span>Designed &amp; developed by Maryam Aslam · Hosted on Vercel</span></div>
   </div>
@@ -640,6 +641,7 @@ function startHero(){
   document.body.classList.remove('locked');
   hero.classList.add('play');
   setTimeout(startTyping,reduce?0:1100);
+  setTimeout(loadChat,1200);
 }
 (function(){
   const L=$('#loader'); let i=0, fin=false;
@@ -808,10 +810,19 @@ projects.forEach(p=>{const k=p.img.split('/').pop().replace('.webp','');p.repo=R
 
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){window.__closeModal&&window.__closeModal();window.__closeLightbox&&window.__closeLightbox()}});
 
-/* ============ CONTACT FORM (FormSubmit, no signup) ============ */
+/* ============ CONTACT FORM (Web3Forms) ============ */
 (function(){
-  const form=$('#contactForm'), ok=$('#formSuccess'), bad=$('#formErrorBox'), btn=$('#submitBtn'), txt=$('#submitBtnText');
+  const ACCESS_KEY='3e9cd964-74f7-494b-906b-df2c6c110117';
+  const FALLBACK_EMAIL='maryamaslam.dev@gmail.com';
+  const form=$('#contactForm'), ok=$('#formSuccess'), bad=$('#formErrorBox'), btn=$('#submitBtn'), txt=$('#submitBtnText'), fb=$('#mailFallback');
   const mark=(el,v)=>{el.closest('.field').classList.toggle('invalid',!v);return v};
+  const val=id=>($(id).value||'').trim();
+
+  function showError(){
+    const body=`Name: ${val('#fname')}\nEmail: ${val('#femail')}\nBusiness: ${val('#fcompany')}\nProject type: ${val('#ftype')}\n\n${val('#fdetails')}`;
+    fb.href=`mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent('New inquiry from your portfolio site')}&body=${encodeURIComponent(body)}`;
+    bad.classList.add('show'); bad.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
   form.addEventListener('submit',async e=>{
     e.preventDefault();
     const n=$('#fname'),m=$('#femail'),t=$('#ftype'),d=$('#fdetails');
@@ -823,14 +834,54 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){window.__closeModal
     ok.classList.remove('show');bad.classList.remove('show');
     if(!v)return;
     btn.disabled=true;txt.textContent='Sending...';
+    const payload={
+      access_key:ACCESS_KEY,
+      subject:'New inquiry from your portfolio site',
+      name:val('#fname'),
+      email:val('#femail'),
+      business:val('#fcompany'),
+      projectType:val('#ftype'),
+      message:val('#fdetails')
+    };
     try{
-      const r=await fetch('https://formsubmit.co/ajax/hiaslammaryam2@gmail.com',{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
-      if(r.ok){ok.classList.add('show');ok.scrollIntoView({behavior:'smooth',block:'nearest'});form.reset();$$('.field',form).forEach(f=>f.classList.remove('invalid'))}
-      else{bad.classList.add('show');bad.scrollIntoView({behavior:'smooth',block:'nearest'})}
-    }catch(err){bad.classList.add('show');bad.scrollIntoView({behavior:'smooth',block:'nearest'})}
+      const res=await fetch('https://api.web3forms.com/submit',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify(payload)
+      });
+      const data=await res.json();
+      if(res.ok&&data.success){
+        ok.classList.add('show'); ok.scrollIntoView({behavior:'smooth',block:'nearest'});
+        form.reset(); $$('.field',form).forEach(f=>f.classList.remove('invalid'));
+      }else{ showError() }
+    }catch(err){ showError() }
     finally{btn.disabled=false;txt.textContent='Send Project Inquiry'}
   });
 })();
+
+/* ============ BOTPRESS CHAT BUBBLE ============ */
+let chatLoaded=false;
+function loadChat(){
+  if(chatLoaded)return; chatLoaded=true;
+  const s=document.createElement('script');
+  s.src='https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js';
+  s.async=true;
+  s.onload=function(){
+    if(window.__botpressMounted)return; window.__botpressMounted=true;
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/3b364f8c-b4e2-49a1-a13c-961703de77e4/config")
+      .then((res) => res.json())
+      .then(({ webchat }) =>
+        window.VdkEdgeWebchat?.mount({
+          ...webchat,
+          mode: "bubble",
+          baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+          botId: "3b364f8c-b4e2-49a1-a13c-961703de77e4",
+        })
+      );
+  };
+  document.body.appendChild(s);
+}
+setTimeout(loadChat,12000); // safety net if the intro is skipped or slow
 })();
 </script>
 </body>
