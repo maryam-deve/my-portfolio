@@ -356,7 +356,6 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line)}
   .rv,.reveal,.stagger>*,.giant .ch,.cut,.sk,.spot{opacity:1!important;transform:none!important}
 }
 </style>
-<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
 </head>
 <body class="locked">
 <div class="progress" id="progress"></div>
@@ -862,24 +861,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){window.__closeModal
 })();
 })();
 </script>
-<!-- ===== Botpress Webchat ===== -->
-<script>
-function initBotpressChat(){
-  if (window.__botpressMounted) return;   // run once
-  window.__botpressMounted = true;
-  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/3b364f8c-b4e2-49a1-a13c-961703de77e4/config")
-    .then((res) => res.json())
-    .then(({ webchat }) =>
-      window.VdkEdgeWebchat?.mount({
-        ...webchat,
-        mode: "bubble",
-        baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
-        botId: "3b364f8c-b4e2-49a1-a13c-961703de77e4",
-      })
-    )
-    .catch((err) => console.error("Botpress webchat could not start:", err));
-}
-</script>
-<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js" async onload="initBotpressChat()"></script>
+<script src="https://cdn.botpress.cloud/webchat/v5.0/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/11/24/03/20261124030155-CWEPLHN2.js" defer></script>
 </body>
 </html>
